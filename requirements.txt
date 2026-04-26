@@ -1,0 +1,15 @@
+langchain
+langgraph
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain_huggingface
+sentence-transformers
+tiktoken
+pydantic
+python-dotenv
+fastapi
+pymongo
+json
+re
+uvicorn
